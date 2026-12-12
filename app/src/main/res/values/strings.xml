@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">USB Manager Pro</string>
+    <string name="tab_usb_devices">USB Qurilmalar</string>
+    <string name="tab_file_explorer">Fayllar</string>
+    <string name="tab_windows_exe">Kompyuter (.exe)</string>
+    <string name="status_no_usb_title">USB mavjud emas</string>
+    <string name="status_no_usb_subtitle">USB ulang. USB fleshka yoki telefon ulanganda barcha xotira, model va fayllar avtomatik ko\'rinadi hamda o\'zbek tilida ovozli xabar beriladi.</string>
+    <string name="action_refresh_usb">Qayta tekshirish</string>
+    <string name="action_test_voice">Ovozni tekshirish</string>
+    <string name="action_open_usb_folder">USB / Telefon xotirasini ochish</string>
+    <string name="usb_connected_badge">USB ulandi</string>
+    <string name="usb_disconnected_badge">USB uzildi</string>
+    <string name="storage_total_label">Jami xotira</string>
+    <string name="storage_used_label">Band qismi</string>
+    <string name="storage_free_label">Bo\'sh joy</string>
+    <string name="tts_toggle_label">O\'zbekcha ovozli xabar (TTS)</string>
+    <string name="windows_section_title">Windows 32-bit (.exe) va GitHub</string>
+    <string name="windows_section_subtitle">Kompyuter uchun tayyor 32-bit ilova va GitHub Actions yml fayli loyiha ichida yaratilgan.</string>
+</resources>

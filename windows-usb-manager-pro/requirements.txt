@@ -1,0 +1,9 @@
+customtkinter>=5.2.2
+Pillow>=10.0.0
+pystray>=0.19.5
+pywin32>=306
+WMI>=1.5.1
+psutil>=5.9.8
+edge-tts>=6.1.12
+pyttsx3>=2.90
+pyinstaller>=6.6.0

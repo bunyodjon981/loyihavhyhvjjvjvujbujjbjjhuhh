@@ -1,0 +1,6 @@
+{
+  "name": "USB Manager Pro",
+  "description": "USB va telefon xotirasini avtomatik aniqlovchi, o'zbek tilida ovozli xabar beruvchi va fayllarni boshqaruvchi ilova.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
